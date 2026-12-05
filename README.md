@@ -63,10 +63,5 @@ python app.py
 
 `app.py` starts the weather API (port 5000) and the simulation API (port 5001), then opens the dashboard on port 3000. Weather forecasts come from the [Open-Meteo API](https://open-meteo.com/).
 
-## Author
-
-**Youssef Kourai**, engineering student at École Centrale de Lyon. [GitHub](https://github.com/YOUSSEF-prg) · [LinkedIn](https://www.linkedin.com/in/youssef-kourai-780814332)
-
-## License
 
 MIT. See [LICENSE](LICENSE).
